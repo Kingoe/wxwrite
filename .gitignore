@@ -1,0 +1,79 @@
+# 环境变量和敏感配置
+.env
+config.yaml
+.local.env
+*.env.local
+
+# Claude Code 本地配置
+.claude/settings.local.json
+.claude/settings.json
+
+# 第三方技能和插件目录
+.agents/
+.baoyu-skills/
+.continue/
+.trae/
+.claude-plugin/
+
+# 只保留 wxwrite 核心技能
+.claude/skills/*
+!.claude/skills/wxwrite/
+!.claude/skills/wxwrite-*/
+
+# 用户个人档案（可选忽略示例保留但不提交个人信息
+.profile/
+!.profile/README.md
+
+# 输出目录
+output/
+
+# Skills lock
+skills-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+
+# 图片生成临时文件
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/images/

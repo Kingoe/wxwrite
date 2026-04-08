@@ -1,0 +1,5 @@
+# 微信公众号 API（发布草稿 + 数据统计必需）
+wechat:
+  appid: "your_appid_here"
+  secret: "your_secret_here"
+  author: ""  # 默认署名（可选）
